@@ -1,0 +1,1 @@
+# tiempos-primarios-y-secundarios-indicativo-activo-griego
